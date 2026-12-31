@@ -1,0 +1,33 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.cache/
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs and local state
+*.log
+.env
+.env.*
+!.env.example
+
+# Tool output
+.pytest_cache/
+.turbo/
+.next/
